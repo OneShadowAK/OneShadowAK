@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Shadow Knight AK <span style="color:#00E5FF">(@OneShadowAK)</span></h1>
-  <h3><em>Full-Stack Systems Builder • Cross-Platform App Architect • Xianxia/Cultivation Localizer</em></h3>
+  <h3><em>Full-Stack Systems Builder • AI Developer • Kotlin Multiplatform &amp; Flutter/Rust Architect • Xianxia Localizer</em></h3>
 
   <p>
     <a href="https://oneshadowak.github.io">
@@ -37,8 +37,19 @@ Building privacy-first, cross-platform reading, watching, translating, and relea
 
 ---
 
-## 🛠 AI Automation, Academic Projects & Localization
+## 📚 Public Kotlin &amp; Cross-Platform Projects
 
+| Project | Description | Links |
+| :--- | :--- | :--- |
+| **[`OneShadowAK/ONE-READ`](https://github.com/OneShadowAK/ONE-READ)** | Offline-first reading, writing &amp; audiobook suite built with **Kotlin &amp; Compose Multiplatform** (Android, Linux Arch KDE Plasma, Windows x64). Powered by **Sherpa-ONNX v1.13.8** offline neural TTS (`VITS-Piper`, `Matcha + Vocos`, `Kokoro`, `Kitten`, `Supertonic 3`), Chinese Pinyin &amp; pronunciation pipeline, **SQLDelight** SQLite v7, `.orbackup` v3 archives, Rich Markdown editor, Media3 audio, and **Ed25519 + SHA-256** signed auto-updates. | [![Repo](https://img.shields.io/badge/Repo-ONE--READ-7C5CFF?style=flat-square&logo=github&logoColor=white)](https://github.com/OneShadowAK/ONE-READ) [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0-00E5FF?style=flat-square&logo=github&logoColor=05060B)](https://github.com/OneShadowAK/ONE-READ/releases/tag/v1.0.0) |
+| **[`OneShadowAK/OmniNotes`](https://github.com/OneShadowAK/OmniNotes)** | Offline-first Kotlin Android notes app with rich notes, checklists, folders, OCR, voice notes, translation, AI assistance, reminders, version history, and customizable themes. | [Repository](https://github.com/OneShadowAK/OmniNotes) |
+| **[`OneShadowAK/Astra`](https://github.com/OneShadowAK/Astra)** | Next-generation manga, manhwa, and manhua reader for Android built with Kotlin. | [Repository](https://github.com/OneShadowAK/Astra) |
+
+---
+
+## 🛠 AI Development, Automation, Academic Projects & Localization
+
+- **AI &amp; AI Development:** Building practical LLM-powered applications, agentic workflows, prompt engineering &amp; evaluation pipelines, on-device neural TTS (`Sherpa-ONNX`), Whisper ASR speech-to-text, and multi-script OCR systems.
 - **One Donghua (一动画) & Donghua Sub Studio:** Full-stack FastAPI + Whisper ASR + Gemini glossary-aware translation + subtitle timing auto-fixer + FFmpeg hard-sub rendering pipeline.
 - **ONE OCR (2026–2027 Minor Project):** Kashi Institute / MGKVP computer science project focused on multi-script OCR text extraction and intelligent layout reconstruction.
 - **Chinese Cultivation & Xianxia Translation (`Shadow Knight AK` / `MTL WORLD`):** Localization, editing & cover direction for *The Primordial Law* (Flying Fish) and *Night Without Borders* (Chen Dong).
@@ -47,11 +58,18 @@ Building privacy-first, cross-platform reading, watching, translating, and relea
 
 ## ⚙️ Core Stack
 
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Compose Multiplatform](https://img.shields.io/badge/Compose%20Multiplatform-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![AI Development](https://img.shields.io/badge/AI%20Development-00E5FF?style=flat-square&logo=openai&logoColor=05060B)
+![Sherpa-ONNX](https://img.shields.io/badge/Sherpa--ONNX-10B981?style=flat-square&logo=onnx&logoColor=white)
+![SQLDelight](https://img.shields.io/badge/SQLDelight-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?style=flat-square&logo=archlinux&logoColor=white)
