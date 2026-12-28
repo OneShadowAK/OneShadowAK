@@ -4,7 +4,7 @@
   <h3><em>Android &amp; Kotlin Multiplatform Developer • AI Development • Founder of YoMitsuApp &amp; ONE READ</em></h3>
 
   <p>
-    <a href="https://github.com/YoMitsuApp/YoMiTsu/releases/download/v5.1.0/YoMiTsu-android-v5.1.0.apk"><img src="https://img.shields.io/badge/download-YoMiTsu--android--v5.1.0.apk-6e56cf?style=flat&logo=android&logoColor=white&labelColor=555555" alt="Download v5.1.0 APK" /></a>
+    <a href="https://github.com/YoMitsuApp/YoMiTsu/releases/download/v5.2.0/YoMiTsu-android-v5.2.0.apk"><img src="https://img.shields.io/badge/download-YoMiTsu--android--v5.2.0.apk-6e56cf?style=flat&logo=android&logoColor=white&labelColor=555555" alt="Download v5.2.0 APK" /></a>
     <a href="https://oneshadowak.github.io"><img src="https://img.shields.io/badge/website-oneshadowak.github.io-6e56cf?style=flat&logo=googlechrome&logoColor=white&labelColor=555555" alt="Website" /></a>
     <a href="https://github.com/sponsors/OneShadowAK"><img src="https://img.shields.io/badge/sponsor-OneShadowAK-b85d8e?style=flat&logo=githubsponsors&logoColor=white&labelColor=555555" alt="Sponsor on GitHub" /></a>
     <a href="https://github.com/YoMitsuApp/YoMiTsu/releases"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/YoMitsuApp/.github/main/stats/live-installs.json&style=flat" alt="Live Device Installs" /></a>
@@ -14,7 +14,7 @@
     <a href="https://github.com/YoMitsuApp/yomitsu-parsers"><img src="https://img.shields.io/badge/parsers-1%2C200%2B-7c6bb8?style=flat&logo=github&logoColor=white&labelColor=555555" alt="Parsers Repo" /></a>
     <a href="https://github.com/YoMitsuApp/yomitsu-parsers/issues/new"><img src="https://img.shields.io/badge/report source-yomitsu--parsers-d97706?style=flat&logo=github&logoColor=white&labelColor=555555" alt="Report Broken Source" /></a>
     <a href="https://github.com/YoMitsuApp/YoMiTsu/issues/new"><img src="https://img.shields.io/badge/report bug-YoMiTsu-c96a2b?style=flat&logo=github&logoColor=white&labelColor=555555" alt="Report App Bug" /></a>
-    <a href="https://github.com/YoMitsuApp/YoMiTsu/releases/tag/v5.1.0"><img src="https://img.shields.io/badge/releases-v5.1.0-3fb950?style=flat&logo=github&logoColor=white&labelColor=555555" alt="Releases" /></a>
+    <a href="https://github.com/YoMitsuApp/YoMiTsu/releases/tag/v5.2.0"><img src="https://img.shields.io/badge/releases-v5.2.0-3fb950?style=flat&logo=github&logoColor=white&labelColor=555555" alt="Releases" /></a>
   </p>
 </div>
 
@@ -22,7 +22,7 @@
 
 ## About
 
-I build offline-first, privacy-respecting **Kotlin Multiplatform**, **Jetpack Compose**, and **AI-powered** reading, streaming, audio, and localization systems — led by **YoMitsuApp (`v5.1.0`)** and **ONE READ (`v1.0.0`)**. Sponsorships on GitHub go **100% directly** toward server upkeep, test devices, and faster KMP desktop/iOS releases.
+I build offline-first, privacy-respecting **Kotlin Multiplatform**, **Jetpack Compose**, and **AI-powered** reading, streaming, audio, and localization systems — led by **YoMitsuApp (`v5.2.0`)** and **ONE READ (`v1.0.0`)**. Sponsorships on GitHub go **100% directly** toward server upkeep, test devices, and faster KMP desktop/iOS releases.
 
 <p>
   <a href="https://github.com/topics/android"><img src="https://img.shields.io/badge/android-3b6ea5?style=flat" alt="android" /></a>
@@ -38,10 +38,24 @@ I build offline-first, privacy-respecting **Kotlin Multiplatform**, **Jetpack Co
 
 | Project | Description | Action |
 | :--- | :--- | :--- |
-| **YoMitsuApp / YoMiTsu** | Pure-Kotlin 8-panel platform (`v5.1.0`): 15 3D/4D Cyber-Cat Splash Screens, Zero-Black-Screen launch, GitHub Sponsors Hub, Detailed Changelog, Media3 streaming, Matrix chat &amp; 7-service Tracker. | <a href="https://github.com/YoMitsuApp/YoMiTsu/releases/download/v5.1.0/YoMiTsu-android-v5.1.0.apk"><img src="https://img.shields.io/badge/download-v5.1.0-6e56cf?style=flat&logo=android&logoColor=white&labelColor=555555" alt="Download v5.1.0" /></a> |
+| **YoMitsuApp / YoMiTsu** | Pure-Kotlin 8-panel platform (`v5.2.0`): 15 3D/4D Cyber-Cat Splash Screens, Zero-Black-Screen launch, GitHub Sponsors Hub, Detailed Changelog, Media3 streaming, Matrix chat &amp; 7-service Tracker. | <a href="https://github.com/YoMitsuApp/YoMiTsu/releases/download/v5.2.0/YoMiTsu-android-v5.2.0.apk"><img src="https://img.shields.io/badge/download-v5.2.0-6e56cf?style=flat&logo=android&logoColor=white&labelColor=555555" alt="Download v5.2.0" /></a> |
 | **YoMitsuApp / yomitsu-parsers** | Unified pure-Kotlin `MediaDomain`-isolated parser engine powering Comic, Novel, Anime, Donghua &amp; Drama sources with real `<option>` server labels. | <a href="https://github.com/YoMitsuApp/yomitsu-parsers"><img src="https://img.shields.io/badge/open-parsers-7c6bb8?style=flat&logo=github&logoColor=white&labelColor=555555" alt="Parsers Repo" /></a> |
 | **YoMitsuApp / yomitsu-discussion** | Nested-thread community discussion module &amp; Discord bridge. | <a href="https://github.com/YoMitsuApp/yomitsu-discussion"><img src="https://img.shields.io/badge/open-discussion-6e56cf?style=flat&logo=github&logoColor=white&labelColor=555555" alt="Discussion Repo" /></a> |
 | **YoMitsuApp / yomitsu-originals** | Cloud catalog powering `YoMiTsu One Novel`. | <a href="https://github.com/YoMitsuApp/yomitsu-originals"><img src="https://img.shields.io/badge/open-originals-6e56cf?style=flat&logo=github&logoColor=white&labelColor=555555" alt="Originals Repo" /></a> |
+
+### How to Download &amp; Install YoMiTsu (`v5.2.0`)
+
+<p>
+  <a href="https://github.com/YoMitsuApp/YoMiTsu/releases/download/v5.2.0/YoMiTsu-android-v5.2.0.apk"><img src="https://img.shields.io/badge/android-v5.2.0_APK-6e56cf?style=flat&logo=android&logoColor=white&labelColor=555555" alt="Download Android APK" /></a>
+  <a href="https://github.com/YoMitsuApp/YoMiTsu/releases/download/v5.2.0/YoMiTsu-windows-x64-v5.2.0.msi"><img src="https://img.shields.io/badge/windows-v5.2.0_MSI-3b6ea5?style=flat&logo=windows&logoColor=white&labelColor=555555" alt="Download Windows MSI" /></a>
+  <a href="https://github.com/YoMitsuApp/YoMiTsu/releases/download/v5.2.0/YoMiTsu-macos-arm64-v5.2.0.dmg"><img src="https://img.shields.io/badge/macos-v5.2.0_DMG-475569?style=flat&logo=apple&logoColor=white&labelColor=555555" alt="Download macOS DMG" /></a>
+  <a href="https://github.com/YoMitsuApp/YoMiTsu/releases/download/v5.2.0/YoMiTsu-linux-x64-v5.2.0.deb"><img src="https://img.shields.io/badge/linux-v5.2.0_DEB-d97706?style=flat&logo=linux&logoColor=white&labelColor=555555" alt="Download Linux DEB" /></a>
+  <a href="https://github.com/YoMitsuApp/YoMiTsu/releases/download/v5.2.0/YoMiTsu-ios-ipados-v5.2.0.ipa"><img src="https://img.shields.io/badge/ios_%26_ipados-v5.2.0_IPA-6e56cf?style=flat&logo=apple&logoColor=white&labelColor=555555" alt="Download iOS/iPadOS IPA" /></a>
+</p>
+
+- **Android (`8.0+`):** Install `YoMiTsu-android-v5.2.0.apk` (or use **Obtainium**). On first install, if **Google Play Protect** shows *"App scan recommended"*, tap **Scan app** (~5s).
+- **Windows / macOS / Linux:** Run `.msi`/`.zip` (*More info → Run anyway* if SmartScreen prompts), drag `.dmg` to Applications (Control-click → **Open**), or run `sudo apt install ./YoMiTsu-linux-x64-v5.2.0.deb` / `./YoMiTsu/bin/YoMiTsu`.
+- **iPadOS &amp; iOS (`16.0+`):** Sideload `YoMiTsu-ios-ipados-v5.2.0.ipa` via **AltStore**, **SideStore**, **Sideloadly**, or **TrollStore**.
 
 ### Live YoMiTsu Screenshots
 
