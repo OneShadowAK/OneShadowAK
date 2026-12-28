@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/YoMitsuApp/.github/main/assets/yomitsu_logo.png" width="128" height="128" alt="OneShadowAK 3D Cyber-Cat Logo" />
+  <img src="./assets/yomitsu-app-logo.png" width="128" height="128" alt="YoMiTsu Digital Neko App Logo" />
   <h1>Amit Kushwaha <span>(@OneShadowAK)</span></h1>
   <h3><em>Android &amp; Kotlin Multiplatform Developer • AI Development • Founder of YoMitsuApp &amp; ONE READ</em></h3>
 
